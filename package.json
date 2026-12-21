@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "DSH 视频理解插件：GIF / 本地视频 / B站视频 → 带时间戳的关键帧与事件时间线（完全复用 ffmpeg + DeepSeek 原生视觉，不引入第二套运行时）",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=22.5"
   },
